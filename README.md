@@ -1,4 +1,4 @@
-[![Muhammad Tayyab — Backend & AI Engineer](./header.svg)](https://muhammad-tayyab-portfolio-omega.vercel.app/)
+[![Muhammad Tayyab — Backend & AI Engineer](./portfolio-header.svg)](https://muhammad-tayyab-portfolio-omega.vercel.app/)
 
 [Portfolio](https://muhammad-tayyab-portfolio-omega.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/muhammad-tayyab-76b9923b1/) · [Résumé (PDF)](https://muhammad-tayyab-portfolio-omega.vercel.app/Muhammad-Tayyab-Resume.pdf) · [Email](mailto:tyab.mujahid@gmail.com)
 
