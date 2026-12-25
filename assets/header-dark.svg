@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="260" viewBox="0 0 1100 260" role="img" aria-labelledby="title">
+  <title id="title">Muhammad Tayyab — Backend &amp; AI Engineer</title>
+  <defs>
+    <clipPath id="card"><rect width="1100" height="260" rx="22"/></clipPath>
+    <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.55" fill="#f0f6fc"/></pattern>
+    <linearGradient id="fade"><stop stop-color="#f0f6fc" stop-opacity="0"/><stop offset=".23" stop-color="#c9d1d9"/><stop offset=".31" stop-color="#191917"/><stop offset=".71" stop-color="#191917"/><stop offset=".78" stop-color="#c9d1d9"/></linearGradient>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1100" height="260" fill="#161b22"/>
+    <path fill="url(#dots)" d="M900 22h133v84H900zM686 156h118v81H686z"/>
+    <circle cx="857" cy="129" r="105" fill="#ff6636"/>
+    <g transform="translate(-70 17) scale(1.12 .86)" fill="none" stroke="url(#fade)" stroke-width="1.1">
+      <path d="M607 210 C660 190 705 -65 838 139 S983 245 1060 123"/>
+      <path d="M607 209 C660 183 705 -49 838 138 S983 234 1060 121"/>
+      <path d="M607 207 C660 175 705 -34 838 137 S983 223 1060 120"/>
+      <path d="M607 206 C660 168 705 -18 838 136 S983 212 1060 118"/>
+      <path d="M607 205 C660 161 705 -2 838 135 S983 201 1060 116"/>
+      <path d="M607 204 C660 154 705 14 838 134 S983 190 1060 114"/>
+      <path d="M607 202 C660 146 705 29 838 133 S983 178 1060 113"/>
+      <path d="M607 201 C660 139 705 45 838 132 S983 167 1060 111"/>
+      <path d="M607 200 C660 132 705 61 838 131 S983 156 1060 109"/>
+      <path d="M607 199 C660 125 705 77 838 130 S983 145 1060 107"/>
+      <path d="M607 197 C660 117 705 92 838 129 S983 134 1060 106"/>
+      <path d="M607 196 C660 110 705 108 838 128 S983 123 1060 104"/>
+      <path d="M607 195 C660 103 705 124 838 127 S983 112 1060 102"/>
+      <path d="M607 193 C660 95 705 139 838 126 S983 101 1060 101"/>
+      <path d="M607 192 C660 88 705 155 838 125 S983 90 1060 99"/>
+      <path d="M607 191 C660 81 705 171 838 124 S983 79 1060 97"/>
+      <path d="M607 190 C660 74 705 187 838 123 S983 68 1060 95"/>
+      <path d="M607 188 C660 66 705 202 838 122 S983 56 1060 94"/>
+      <path d="M607 187 C660 59 705 218 838 121 S983 45 1060 92"/>
+      <path d="M607 186 C660 52 705 234 838 120 S983 34 1060 90"/>
+      <path d="M607 185 C660 45 705 250 838 119 S983 23 1060 88"/>
+      <path d="M607 183 C660 37 705 265 838 118 S983 12 1060 87"/>
+      <path d="M607 182 C660 30 705 281 838 117 S983 1 1060 85"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" fill="#f0f6fc">
+      <text x="46" y="103" font-weight="bold" font-size="65" letter-spacing="-3">Muhammad Tayyab<tspan fill="#ff6636">.</tspan></text>
+      <text x="50" y="159" font-size="35" letter-spacing="-1">Backend &amp; AI Engineer</text>
+    </g>
+    <text x="51" y="207" font-family="monospace" font-size="21" fill="#c9d1d9">Python<tspan x="145" fill="#ff6636">/</tspan><tspan x="175">.NET</tspan><tspan x="244" fill="#ff6636">/</tspan><tspan x="274">AI Agents</tspan><tspan x="405" fill="#ff6636">/</tspan><tspan x="435">RAG</tspan></text>
+  </g>
+</svg>
